@@ -1,0 +1,25 @@
+# Local outputs and test environments
+/dist/
+/.tmp/
+**/build/
+**/.tools/
+node_modules/
+**/__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Signing material and local release state
+*.keystore
+*.jks
+*.p12
+*.dpapi
+*.pem
+*.key
+*.idsig
+*.apk
+*.zip
+android/signer.sha256
+.env
+.env.*

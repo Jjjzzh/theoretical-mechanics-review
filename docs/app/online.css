@@ -1,0 +1,22 @@
+/* 手机上按单栏阅读，打印时沿用单页 A4 排版。 */
+.sheetwrap{position:relative}
+.lab{scroll-margin-top:20px}
+.repo-links{display:flex;justify-content:center;gap:12px;color:#4a6394;font-size:13px;margin-top:-5px;padding-bottom:28px}
+.repo-links a:hover{text-decoration:underline}
+@media print{.repo-links{display:none}}
+@media screen and (max-width:865px){
+  .sheetwrap{border:1px solid var(--line);border-radius:15px;background:white}
+  .sheet{width:100%;min-height:0;padding:17px;font-size:14.5px;line-height:1.72}
+  .sheet>header{display:none}
+  .sheet>div{display:block}
+  .sheet section{margin:0 0 22px}
+  .sheet>div>div:last-child section:last-child{margin-bottom:0}
+  .sheet h3{color:var(--main);font-size:16px;padding-bottom:6px;border-color:var(--line)}
+  .sheet p{margin:6px 0;max-width:100%;position:relative;overflow-x:auto;padding-block:2px}
+  .sheet .katex{font-size:1.1em}
+}
+@media (max-width:480px){
+  .dialogfoot{flex-wrap:wrap}
+  .dialogfoot .btn{flex:1 1 auto;min-height:42px}
+  .notebox{max-height:42vh}
+}
