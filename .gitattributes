@@ -4,3 +4,9 @@
 *.webp binary
 *.woff2 binary
 *.pdf binary
+
+# docs contains the live web app, including its original JS and CSS.
+docs/app/** linguist-documentation=false
+docs/index.html linguist-documentation=false
+docs/vendor/** linguist-vendored
+tools/offline.tpl linguist-language=HTML

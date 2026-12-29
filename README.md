@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#topics"><b>14 个考点</b></a>　·　<a href="https://jjjzzh.github.io/theoretical-mechanics-review/#quiz"><b>56 道自测</b></a>　·　<a href="https://jjjzzh.github.io/theoretical-mechanics-review/#papers"><b>3 套历年卷</b></a>　·　<a href="https://jjjzzh.github.io/theoretical-mechanics-review/#library"><b>34 页作业</b></a>
+  <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#topics"><b>14 个考点</b></a> · <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#quiz"><b>56 道自测</b></a> · <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#papers"><b>3 套历年卷</b></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Jjjzzh/theoretical-mechanics-review/releases/latest/download/mechanics-a4.pdf">下载 A4 速记表</a>　 / 　<a href="https://jjjzzh.github.io/theoretical-mechanics-review/#formulas">公式速查</a>　 / 　<a href="https://github.com/Jjjzzh/theoretical-mechanics-review/releases/latest">全部下载</a>
+  <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#formulas">公式速查</a> · <a href="https://jjjzzh.github.io/theoretical-mechanics-review/#library">34 页作业</a> · <a href="https://github.com/Jjjzzh/theoretical-mechanics-review/releases/latest/download/mechanics-a4.pdf">A4 速记表</a>
 </p>
 
 ## 先试一道题
@@ -44,11 +44,15 @@
 
 ### 练一套真题
 
-[2025–26 期末 A 卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/0)　·　[2022–23 静力学卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/1)　·　[2021–22 静力学卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/2)
+- [2025–26 期末 A 卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/0)
+- [2022–23 静力学卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/1)
+- [2021–22 静力学卷](https://jjjzzh.github.io/theoretical-mechanics-review/#papers/2)
 
 选择「整卷计时」，在纸上作答后交卷，按解析逐题自评。三套卷共 17 道大题。自测做错的题会自动进入[错题本](https://jjjzzh.github.io/theoretical-mechanics-review/#errors)，大题可以手动标记。
 
 ## 在手机和电脑上使用
+
+[查看全部下载和文件校验值](https://github.com/Jjjzzh/theoretical-mechanics-review/releases/latest)
 
 | 使用场景 | 打开方式 |
 | :--- | :--- |
