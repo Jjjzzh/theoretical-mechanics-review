@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jjjzzh.github.io/theoretical-mechanics-review/"><img src="docs/media/cover.png" width="100%" alt="理论力学期末复习 · MEC2201A · 静力学、运动学、动力学"></a>
+  <a href="https://jjjzzh.github.io/theoretical-mechanics-review/"><img src="docs/media/cover.webp" width="100%" alt="理论力学期末复习 · MEC2201A · 静力学、运动学、动力学"></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 [打开纯滚动演示](https://jjjzzh.github.io/theoretical-mechanics-review/#learn/8/demo)，把「轮缘位置」从 0° 拖到 180°，观察绿色速度箭头的变化。
 
-[![电脑端的纯滚动演示与安卓端的复习首页，点击进入交互演示](docs/media/preview.png)](https://jjjzzh.github.io/theoretical-mechanics-review/#learn/8/demo)
+[![电脑端的纯滚动演示与安卓端的复习首页，点击进入交互演示](docs/media/preview.webp)](https://jjjzzh.github.io/theoretical-mechanics-review/#learn/8/demo)
 
 <details>
 <summary><b>查看答案与原因</b></summary>
